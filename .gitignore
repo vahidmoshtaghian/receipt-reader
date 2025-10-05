@@ -1,0 +1,40 @@
+**/appsettings.*
+
+# Ignore build output
+**/bin/
+**/obj/
+
+# Ignore Rider and Visual Studio user settings
+*.DotSettings.user
+.vs/
+.idea/
+
+# Ignore NuGet packages
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+.nuget/
+
+# Ignore logs and temp files
+*.log
+*.tmp
+
+# Ignore test results
+TestResults/
+
+# Ignore user secrets
+secrets.json
+
+# Ignore generated files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Ignore solution file (if you want to keep it out of git)
+RabbitMqTest.sln
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db

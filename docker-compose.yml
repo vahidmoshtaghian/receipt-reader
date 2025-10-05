@@ -1,0 +1,24 @@
+﻿services:
+  presentation-consumer-api:
+    image: presentation-consumer-api
+    build:
+      context: .
+      dockerfile: Presentation.Consumer.Api/Dockerfile
+    ports:
+      - "8080:8080"
+
+  presentation-receipt-reader-worker:
+    image: presentation-receipt-reader-worker
+    build:
+      context: .
+      dockerfile: Presentation.ReceiptReader.Worker/Dockerfile
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      RABBITMQ_DEFAULT_USER: admin
+      RABBITMQ_DEFAULT_PASS: admin
